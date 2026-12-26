@@ -1,2 +1,2 @@
-master upper-constraints https://opendev.org/openstack/requirements.git stable/2026.2 568297f47d9960a0a4ba5466aca5fd8bdd0bbd15 -
-master watcher https://opendev.org/openstack/watcher.git stable/2026.2 344bac0cf2e5d836109db9024f546c4956c998a6 17.0.0.0rc2.dev3
+master upper-constraints https://opendev.org/openstack/requirements.git stable/2026.2 cf56881dca9196fe77bb3daeb97e00fb224d5b08 -
+master watcher https://opendev.org/openstack/watcher.git stable/2026.2 9e00e661de6f54d041874c25e0009326fb93f1cd 17.0.2.dev5
