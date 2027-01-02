@@ -1,2 +1,2 @@
-master upper-constraints https://opendev.org/openstack/requirements.git stable/2026.2 568297f47d9960a0a4ba5466aca5fd8bdd0bbd15 -
-master nova https://opendev.org/openstack/nova.git stable/2026.2 dcae7ceddcedfe2c0e623cc8ab3fcad8690ba1dc 34.0.0.0rc2.dev2
+master upper-constraints https://opendev.org/openstack/requirements.git stable/2026.2 cf56881dca9196fe77bb3daeb97e00fb224d5b08 -
+master nova https://opendev.org/openstack/nova.git stable/2026.2 9aad107b7cfa742e205acfa500ea07bfb6305efc 34.1.1.dev7
